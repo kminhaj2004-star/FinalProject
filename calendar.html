@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Golds Gym - Gym Calendar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="calendar.css">
+</head>
+<body>
+
+    
+    <header class="topbar">
+        <div class="logo">Golds Gym</div>
+        <nav class="main-nav">
+            <a href="index.html">About Us</a>
+            <a href="membership.html">Register</a>
+            <a href="calendar.html">Calendar</a>
+        </nav>
+    </header>
+
+    
+    <section class="page-title">
+        <h1>Gym calendar</h1>
+    </section>
+
+    <main>
+        
+        <section class="slideshow-area">
+            <div class="slideshow-box">
+                <img id="slideImage" src="slide1.jpg" alt="Gym slideshow image">
+                <button class="slide-btn left" id="prevBtn">&#10094;</button>
+                <button class="slide-btn right" id="nextBtn">&#10095;</button>
+            </div>
+
+            <div class="dots">
+                <span class="dot active" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+                <span class="dot" data-index="3"></span>
+            </div>
+        </section>
+
+        
+        <section class="calendar-area">
+            <h2>Gym calendar Area</h2>
+
+            
+            <div id="calendar"></div>
+
+            <p class="small-note">
+                 Click a date to see the event for that day.
+            </p>
+
+            <div id="eventBox" class="event-box hidden"></div>
+        </section>
+    </main>
+
+    
+    <footer class="site-footer">
+        <p>Strength | Community | Results</p>
+        <p> Golds Gym. All rights reserved.</p>
+    </footer>
+
+    <script src="calendar.js"></script>
+</body>
+</html>

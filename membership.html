@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Golds Gym - Membership Registration</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="membership.css">
+</head>
+<body>
+
+    
+    <header class="topbar">
+        <div class="logo">Golds Gym</div>
+        <nav class="main-nav">
+            <a href="index.html">About Us</a>
+            <a href="membership.html">Register</a>
+            <a href="calendar.html">Calendar</a>
+        </nav>
+    </header>
+
+    
+    <section class="hero">
+        
+        <img src="register-hero.jpg" alt="People training at Golds Gym" class="hero-image">
+        <div class="hero-text">
+            <h1>Membership Registration</h1>
+            <p>Join Golds Gym and start your fitness journey today.</p>
+        </div>
+    </section>
+
+    <main>
+        
+        <section class="form-and-image">
+            <div class="form-container">
+                <h2>Registration Form</h2>
+                <p class="note">All fields are required.</p>
+
+                
+                <div id="errorBox" class="error-box hidden">
+                    <h3>Please fix the following:</h3>
+                    <ul id="errorList"></ul>
+                </div>
+
+                <form id="membershipForm" novalidate>
+                    <label for="fullName">Full Name:</label>
+                    <input type="text" id="fullName" name="fullName">
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email">
+
+                    <label for="phone">Phone Number:</label>
+                    <input type="text" id="phone" name="phone" placeholder="(000)000-0000">
+
+                    <label for="membershipType">Membership Type:</label>
+                    <select id="membershipType" name="membershipType">
+                        <option value="">-- Select a plan --</option>
+                        <option value="Basic">Basic</option>
+                        <option value="Premium">Premium</option>
+                        <option value="Student">Student</option>
+                    </select>
+
+                    <label for="goals">Fitness Goals:</label>
+                    <textarea id="goals" name="goals" rows="4"
+                              placeholder="Example: lose weight, build muscle, more energy..."></textarea>
+
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age" min="16" max="80">
+
+                    <fieldset class="small-group">
+                        <legend>Gender:</legend>
+                        <label>
+                            <input type="radio" name="gender" value="Male"> Male
+                        </label>
+                        <label>
+                            <input type="radio" name="gender" value="Female"> Female
+                        </label>
+                    </fieldset>
+
+                    
+                    <label for="workoutTime">Preferred Workout Time:</label>
+                    <select id="workoutTime" name="workoutTime">
+                        <option value="">-- Choose a time --</option>
+                        <option value="Morning">Morning</option>
+                        <option value="Afternoon">Afternoon</option>
+                        <option value="Evening">Evening</option>
+                    </select>
+
+                    
+                    <label for="experience">Experience Level:</label>
+                    <select id="experience" name="experience">
+                        <option value="">-- Choose level --</option>
+                        <option value="Beginner">Beginner</option>
+                        <option value="Intermediate">Intermediate</option>
+                        <option value="Advanced">Advanced</option>
+                    </select>
+
+                    <fieldset class="small-group">
+                        <legend>Payment Method:</legend>
+                        <label>
+                            <input type="radio" name="payment" value="Credit Card"> Credit Card
+                        </label>
+                        <label>
+                            <input type="radio" name="payment" value="Debit Card"> Debit Card
+                        </label>
+                        <label>
+                            <input type="radio" name="payment" value="Cash"> Cash
+                        </label>
+                    </fieldset>
+
+                    <div class="button-row">
+                        <button type="submit">Join Now</button>
+                        <button type="button" id="resetBtn">Reset</button>
+                    </div>
+                </form>
+            </div>
+
+            
+            <div class="side-image-box">
+                
+                <img src="register-side.jpg" alt="Golds Gym interior" class="side-image">
+            </div>
+        </section>
+    </main>
+
+    
+    <footer class="site-footer">
+        <p>Strength | Community | Results</p>
+        <p> Golds Gym. All rights reserved.</p>
+    </footer>
+
+    
+    <script src="membership.js"></script>
+</body>
+</html>
